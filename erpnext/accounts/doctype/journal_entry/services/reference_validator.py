@@ -22,8 +22,7 @@ REFERENCE_PARTY_ACCOUNT_FIELDS = {
 
 @allow_regional
 def is_link_used_as_reference_only(doc, row) -> bool:
-	"""Return True when the row's reference only records which document
-	the entry relates to and nothing else."""
+	"""Return True when the row only links a document: skip its outstanding, checks and auto-fill."""
 	return False
 
 

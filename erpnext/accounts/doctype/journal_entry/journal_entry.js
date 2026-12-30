@@ -221,7 +221,7 @@ frappe.ui.form.on("Journal Entry Account", {
 });
 
 Object.assign(erpnext.journal_entry, {
-	// Determines if a row is used as a reference only, without affecting the actual accounting.
+	// Return true when the row only links a document, so its outstanding isn't auto-filled.
 	is_link_used_as_reference_only: () => false,
 
 	load_defaults(frm) {
